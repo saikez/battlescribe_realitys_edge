@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <gameSystem id="29c4-7ecd-7e60-5177" name="Reality&apos;s Edge" revision="1" battleScribeVersion="2.03" authorName="saikez" authorContact="saikez@yahoo.com" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
-  <readme>Built from scratch with much frustration :^)
-
-These data packs include minor edits where sections of the book had typos, inconsistencies, incorrect (but deductable) names or references, and straight up undefined references. It also has several edits to compress some information without changing important wording. All information is referenced.
-
-Operator profiles are changed dynamically as you equip certain gear or chrome, including anything with the On/Off rule. Weapon profiles, and Operator profiles that are otherwise situational, are not dynamically changed.
-
-TODO (And really should have been done while working on it but 4am work :^) ): Leave comments where information was condensed or changed in some form from the original reference.</readme>
+  <readme>Built from scratch with much frustration :^)</readme>
   <publications>
     <publication id="35c0-4280-5bd0-3fd1" name="Reality&apos;s Edge" shortName="Reality&apos;s Edge" publisher="Reality&apos;s Edge Cyberpunk Skirmish Rules" publicationDate="22 Aug 2019" publisherUrl="https://ospreypublishing.com/reality-039-s-edge"/>
   </publications>
@@ -112,7 +106,7 @@ TODO (And really should have been done while working on it but 4am work :^) ): L
         <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dce3-429f-6d28-6b11" type="min"/>
       </constraints>
     </categoryEntry>
-    <categoryEntry id="621b-1fd1-23b6-13a6" name="Campaign" publicationId="35c0-4280-5bd0-3fd1" page="268" hidden="false">
+    <categoryEntry id="621b-1fd1-23b6-13a6" name="Crew HQ" publicationId="35c0-4280-5bd0-3fd1" page="268" hidden="false">
       <constraints>
         <constraint field="selections" scope="parent" value="-1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f7af-15dc-e3fa-75f9" type="min"/>
         <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2c14-bd48-212d-98d1" type="max"/>

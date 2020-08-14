@@ -125,7 +125,7 @@
         <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="bf64-b964-dcdb-872c" name="Crew" hidden="false" collective="false" import="true" type="upgrade">
+    <selectionEntry id="bf64-b964-dcdb-872c" name="Crew Stash" hidden="false" collective="false" import="true" type="upgrade">
       <categoryLinks>
         <categoryLink id="3097-cc1a-6a5a-93f3" name="New CategoryLink" hidden="false" targetId="621b-1fd1-23b6-13a6" primary="true"/>
       </categoryLinks>
@@ -419,6 +419,14 @@
           <entryLinks>
             <entryLink id="850d-f4e8-08f5-3e64" name="Drone Upgrades" hidden="false" collective="false" import="true" targetId="bea8-cb4a-7dbe-eb19" type="selectionEntryGroup"/>
           </entryLinks>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="4950-b59a-fa3c-482f" name="Skills" publicationId="35c0-4280-5bd0-3fd1" page="93" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -437,6 +445,14 @@
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
@@ -445,6 +461,10 @@
       <costs>
         <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="40.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="-40.0"/>
+        <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+        <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+        <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="78df-92a5-a3c3-5096" name="Predator Fire Support Drone" publicationId="35c0-4280-5bd0-3fd1" page="174" hidden="false" collective="false" import="true" type="model">
@@ -559,6 +579,14 @@
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="ca2c-f4c9-a1fe-5101" name="Drone Upgrades" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -568,6 +596,14 @@
           <entryLinks>
             <entryLink id="4970-d5d3-3f5c-fa87" name="Drone Upgrades" hidden="false" collective="false" import="true" targetId="bea8-cb4a-7dbe-eb19" type="selectionEntryGroup"/>
           </entryLinks>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="e697-3c6e-3480-f84f" name="Skills" publicationId="35c0-4280-5bd0-3fd1" page="93" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -586,6 +622,14 @@
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
@@ -594,6 +638,10 @@
       <costs>
         <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="30.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="-30.0"/>
+        <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+        <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+        <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="7618-2526-c319-d870" name="Fire Support Helo-Drone" publicationId="35c0-4280-5bd0-3fd1" page="174" hidden="false" collective="false" import="true" type="model">
@@ -709,6 +757,14 @@
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="0ec4-b862-8e63-dfd7" name="Drone Upgrades" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -718,6 +774,14 @@
           <entryLinks>
             <entryLink id="eb40-0893-e159-43b1" name="Drone Upgrades" hidden="false" collective="false" import="true" targetId="bea8-cb4a-7dbe-eb19" type="selectionEntryGroup"/>
           </entryLinks>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="1109-002b-3cc0-82fc" name="Skills" publicationId="35c0-4280-5bd0-3fd1" page="93" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -736,6 +800,14 @@
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
@@ -744,6 +816,10 @@
       <costs>
         <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="30.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="-30.0"/>
+        <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+        <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+        <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="9bd5-8c52-61a2-6110" name="Surveillance Helo-Drone" publicationId="35c0-4280-5bd0-3fd1" page="175" hidden="false" collective="false" import="true" type="model">
@@ -852,6 +928,14 @@
           <entryLinks>
             <entryLink id="b01c-78f3-c874-e3b0" name="Drone Upgrades" hidden="false" collective="false" import="true" targetId="bea8-cb4a-7dbe-eb19" type="selectionEntryGroup"/>
           </entryLinks>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="3578-1c9e-b88b-4cd9" name="Skills" publicationId="35c0-4280-5bd0-3fd1" page="93" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -870,6 +954,14 @@
               </entryLinks>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
@@ -878,6 +970,10 @@
       <costs>
         <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="35.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="-35.0"/>
+        <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+        <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+        <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
       </costs>
     </selectionEntry>
   </selectionEntries>
@@ -1312,7 +1408,7 @@
         </profile>
         <profile id="6d2e-8928-f7b1-58e2" name="High-End Hacking" publicationId="35c0-4280-5bd0-3fd1" page="85" hidden="false" typeId="7fd2-fc3a-391d-df3d" typeName="Edge">
           <characteristics>
-            <characteristic name="Description" typeId="ca99-c7ab-5571-776e">Console Cowboys are the original net-runners. They start with a cyber-deck—always a custom job—which uses the stats below. Through their cyber-deck, they have the Hacking ability. Should the Console Cowboy lose all their cyber-deck’s DHP, they may no longer use apps. During the Clean-Up Phase of the game turn after the turn in which they lost their last DHP, they regain 2 DHPs and may use their app(s) once again.</characteristic>
+            <characteristic name="Description" typeId="ca99-c7ab-5571-776e">Through their cyber-deck, Console Cowboys have the Hacking ability. Should the Console Cowboy lose all their cyber-deck’s DHP, they may no longer use apps. During the Clean-Up Phase of the game turn after the turn in which they lost their last DHP, they regain 2 DHPs and may use their app(s) once again.</characteristic>
           </characteristics>
         </profile>
         <profile id="c685-6c85-c1ee-b58a" name="Personal Motivation" publicationId="35c0-4280-5bd0-3fd1" page="86" hidden="false" typeId="7a97-ce74-1b06-5a7c" typeName="Advanced Options">
@@ -2572,6 +2668,14 @@
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="f79e-e6ba-0c1e-7b5c" name="Skills" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -2630,6 +2734,14 @@
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -7090,6 +7202,14 @@
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -7545,6 +7665,11 @@
           </constraints>
           <costs>
             <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="-4.0"/>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -9052,6 +9177,14 @@
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="3dd3-20c8-086e-b2e8" name="Skills" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -9110,6 +9243,14 @@
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -9736,6 +9877,14 @@
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -10718,7 +10867,16 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
                 <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="860e-a2f3-9c14-183f" type="min"/>
               </constraints>
               <selectionEntries>
-                <selectionEntry id="568c-3b6b-3b53-9bfa" name="Drone Skill" publicationId="35c0-4280-5bd0-3fd1" page="93" hidden="false" collective="false" import="true" type="upgrade"/>
+                <selectionEntry id="568c-3b6b-3b53-9bfa" name="Drone Skill" publicationId="35c0-4280-5bd0-3fd1" page="93" hidden="false" collective="false" import="true" type="upgrade">
+                  <costs>
+                    <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                    <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                    <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                    <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                    <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                    <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+                  </costs>
+                </selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
                 <selectionEntryGroup id="63e7-96d9-5fef-c977" name="Avoiding Trouble" publicationId="35c0-4280-5bd0-3fd1" page="93" hidden="false" collective="false" import="true">
@@ -10744,6 +10902,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -10910,6 +11076,7 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
         <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
         <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="e35c-7c61-6998-4e47" name="Drone DEF Upgrade" hidden="false" collective="false" import="true" type="upgrade">
@@ -10922,6 +11089,7 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
         <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
         <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="512e-4cc8-be69-a8da" name="Drone FW Upgrade" hidden="false" collective="false" import="true" type="upgrade">
@@ -10934,6 +11102,7 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
         <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
         <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="a2d4-d60f-9ae8-0ad6" name="Drone HP Upgrade" hidden="false" collective="false" import="true" type="upgrade">
@@ -10946,6 +11115,7 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
         <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
         <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="9237-26cb-1c61-462e" name="Drone MEL Upgrade" hidden="false" collective="false" import="true" type="upgrade">
@@ -10958,6 +11128,7 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
         <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
         <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="ce3f-7afd-2641-d2b9" name="Drone MET Upgrade" hidden="false" collective="false" import="true" type="upgrade">
@@ -10970,6 +11141,7 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
         <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
         <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="c097-1ab3-7e5e-384d" name="Drone MOV Upgrade" hidden="false" collective="false" import="true" type="upgrade">
@@ -10982,6 +11154,7 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
         <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
         <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="8896-6c6f-738b-1e6c" name="Drone STR Upgrade" hidden="false" collective="false" import="true" type="upgrade">
@@ -10994,6 +11167,7 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
         <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
         <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
         <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="e664-236f-2434-25d0" name="Drone Jockey Showrunner&apos;s Drone" hidden="false" collective="false" import="true" type="upgrade">
@@ -11007,6 +11181,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
       <constraints>
         <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b479-bde3-6056-dcce" type="max"/>
       </constraints>
+      <costs>
+        <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+        <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+        <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+        <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+        <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+      </costs>
     </selectionEntry>
     <selectionEntry id="54f0-3df2-2f32-8676" name="Enforcer" publicationId="35c0-4280-5bd0-3fd1" page="96" hidden="false" collective="false" import="true" type="model">
       <modifiers>
@@ -11287,19 +11469,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
             <characteristic name="Description" typeId="2ca0-2094-ebc0-6c43">Successfully trade places with a friendly model or take a model of equal or higher value out-of-action.</characteristic>
           </characteristics>
         </profile>
-        <profile id="ef30-2637-8db1-8362" name="Showrunner" publicationId="35c0-4280-5bd0-3fd1" page="78" hidden="false" typeId="7fd2-fc3a-391d-df3d" typeName="Edge">
+        <profile id="a40a-4ce5-5133-cb05" name="Bodyguard" publicationId="35c0-4280-5bd0-3fd1" page="98" hidden="false" typeId="7fd2-fc3a-391d-df3d" typeName="Edge">
           <modifiers>
-            <modifier type="set" field="hidden" value="true">
+            <modifier type="set" field="ca99-c7ab-5571-776e" value="If an enemy model moves within melee range of a friendly crew member, and the Enforcer is within 6” of that crew member, the Enforcer may pass an Agility Test to attempt to intercede. If successful, the Enforcer and the crew member swap places. You may not use this ability if the Enforcer is in base contact with an enemy model. You may only use this ability once per turn.">
               <conditions>
-                <condition field="selections" scope="ancestor" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="55d2-8ac8-b6dd-bdbf" type="notInstanceOf"/>
+                <condition field="selections" scope="ancestor" value="0.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="55d2-8ac8-b6dd-bdbf" type="instanceOf"/>
               </conditions>
             </modifier>
           </modifiers>
-          <characteristics>
-            <characteristic name="Description" typeId="ca99-c7ab-5571-776e">Replace “Showrunner” in the Bodyguard Edge with “any friendly crew member within 6”.” Gain the Do or Die skill.</characteristic>
-          </characteristics>
-        </profile>
-        <profile id="a40a-4ce5-5133-cb05" name="Bodyguard" publicationId="35c0-4280-5bd0-3fd1" page="98" hidden="false" typeId="7fd2-fc3a-391d-df3d" typeName="Edge">
           <characteristics>
             <characteristic name="Description" typeId="ca99-c7ab-5571-776e">If an enemy model moves within melee range of a friendly Showrunner, and the Enforcer is within 6” of the Showrunner, the Enforcer may pass an Agility Test to attempt to intercede. If successful, the Enforcer and the Showrunner swap places. You may not use this ability if the Enforcer is in base contact with an enemy model. You may only use this ability once per turn.</characteristic>
           </characteristics>
@@ -11443,6 +11620,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -11482,7 +11667,16 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
                 <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="bb80-8fbe-734a-4683" name="+1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="97" hidden="false" collective="false" import="true" type="upgrade"/>
+            <selectionEntry id="bb80-8fbe-734a-4683" name="+1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="97" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
         <selectionEntryGroup id="d8ce-72e2-88b9-13d2" name="Tricks of the Trade" publicationId="35c0-4280-5bd0-3fd1" page="86" hidden="false" collective="false" import="true">
@@ -11552,6 +11746,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
                       <infoLinks>
                         <infoLink id="9250-64d3-090f-b0b6" name="Confident Command" hidden="false" targetId="fa03-597e-f1a0-0215" type="profile"/>
                       </infoLinks>
+                      <costs>
+                        <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                        <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                        <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                        <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                        <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+                      </costs>
                     </selectionEntry>
                     <selectionEntry id="61ed-49cc-1788-1437" name="Brave" hidden="false" collective="false" import="true" type="upgrade">
                       <constraints>
@@ -11560,6 +11762,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
                       <infoLinks>
                         <infoLink id="f005-2266-06cc-645c" name="Brave" hidden="false" targetId="0464-5991-98fc-0831" type="profile"/>
                       </infoLinks>
+                      <costs>
+                        <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                        <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                        <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                        <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                        <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                        <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+                      </costs>
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
@@ -11601,11 +11811,27 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
               <constraints>
                 <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="be88-f444-d238-ee20" type="max"/>
               </constraints>
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
             </selectionEntry>
             <selectionEntry id="c6b5-fc27-1353-9908" name="Street Fighting" hidden="false" collective="false" import="true" type="upgrade">
               <constraints>
                 <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a945-0653-8636-28ec" type="max"/>
               </constraints>
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
@@ -11629,6 +11855,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
               <infoLinks>
                 <infoLink id="93be-44b2-ae64-80c1" name="Motivator" hidden="false" targetId="74ec-df12-c3a1-2ef8" type="profile"/>
               </infoLinks>
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
             </selectionEntry>
             <selectionEntry id="5982-033e-888d-d10a" name="Heavy Support" hidden="false" collective="false" import="true" type="upgrade">
               <constraints>
@@ -11644,6 +11878,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
               <infoLinks>
                 <infoLink id="80c7-752a-2ca2-f27e" name="Up-Armed" hidden="false" targetId="4d4f-4900-bec6-69cf" type="rule"/>
               </infoLinks>
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
@@ -12011,6 +12253,14 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -12040,7 +12290,16 @@ Drones are built with multiple fail-safes to prevent tampering, but the unique l
                 <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="f031-bf2d-9771-18f3" name="-1 MET, +1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="101" hidden="false" collective="false" import="true" type="upgrade"/>
+            <selectionEntry id="f031-bf2d-9771-18f3" name="-1 MET, +1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="101" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
         <selectionEntryGroup id="36a8-c6d8-e9d6-0aaf" name="Tricks of the Trade" publicationId="35c0-4280-5bd0-3fd1" page="86" hidden="false" collective="false" import="true">
@@ -12545,6 +12804,14 @@ Add +1 to all Survival Tests when this Showrunner enters bystander crowds.</char
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -12574,7 +12841,16 @@ Add +1 to all Survival Tests when this Showrunner enters bystander crowds.</char
                 <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="9d4a-7829-6f76-8493" name="+1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="97" hidden="false" collective="false" import="true" type="upgrade"/>
+            <selectionEntry id="9d4a-7829-6f76-8493" name="+1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="97" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
         <selectionEntryGroup id="6ad5-f3c2-2112-e33c" name="Tricks of the Trade" publicationId="35c0-4280-5bd0-3fd1" page="86" hidden="false" collective="false" import="true">
@@ -13091,6 +13367,14 @@ When this Showrunner uses the Medical Knowledge Edge, they add +1 to the number 
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
         <selectionEntry id="fec2-9ec3-651a-e53e" name="Free Collapsible Stave" publicationId="35c0-4280-5bd0-3fd1" page="113" hidden="false" collective="false" import="true" type="upgrade">
           <constraints>
@@ -13099,6 +13383,14 @@ When this Showrunner uses the Medical Knowledge Edge, they add +1 to the number 
           <infoLinks>
             <infoLink id="d6da-a8de-c0aa-c16e" name="Collapsible Stave" hidden="false" targetId="f750-278c-4cd3-ad94" type="profile"/>
           </infoLinks>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -13128,7 +13420,16 @@ When this Showrunner uses the Medical Knowledge Edge, they add +1 to the number 
                 <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="553a-e17a-4714-0fe3" name="+2 HP" publicationId="35c0-4280-5bd0-3fd1" page="97" hidden="false" collective="false" import="true" type="upgrade"/>
+            <selectionEntry id="553a-e17a-4714-0fe3" name="+2 HP" publicationId="35c0-4280-5bd0-3fd1" page="97" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
         <selectionEntryGroup id="8b83-ee15-8b39-2108" name="Tricks of the Trade" publicationId="35c0-4280-5bd0-3fd1" page="86" hidden="false" collective="false" import="true">
@@ -13656,6 +13957,14 @@ When this Showrunner uses the Medical Knowledge Edge, they add +1 to the number 
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -13685,8 +13994,26 @@ When this Showrunner uses the Medical Knowledge Edge, they add +1 to the number 
                 <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="0707-9aca-c7bf-aec0" name="+1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="116" hidden="false" collective="false" import="true" type="upgrade"/>
-            <selectionEntry id="91ab-3df0-4902-5916" name="+2 MEL" publicationId="35c0-4280-5bd0-3fd1" page="116" hidden="false" collective="false" import="true" type="upgrade"/>
+            <selectionEntry id="0707-9aca-c7bf-aec0" name="+1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="116" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="91ab-3df0-4902-5916" name="+2 MEL" publicationId="35c0-4280-5bd0-3fd1" page="116" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
         <selectionEntryGroup id="1e43-2a97-2e5a-7409" name="Tricks of the Trade" publicationId="35c0-4280-5bd0-3fd1" page="86" hidden="false" collective="false" import="true">
@@ -14216,6 +14543,14 @@ A Tracer may make multiple tests each turn but may only test for each specific p
               </selectionEntryGroups>
             </selectionEntryGroup>
           </selectionEntryGroups>
+          <costs>
+            <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+            <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+            <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+            <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+            <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+            <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -14245,8 +14580,26 @@ A Tracer may make multiple tests each turn but may only test for each specific p
                 <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="0320-2767-ac81-5b0d" name="+1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="120" hidden="false" collective="false" import="true" type="upgrade"/>
-            <selectionEntry id="9356-4db8-7727-8963" name="+2 MOV" publicationId="35c0-4280-5bd0-3fd1" page="120" hidden="false" collective="false" import="true" type="upgrade"/>
+            <selectionEntry id="0320-2767-ac81-5b0d" name="+1 MOV and +1 MEL" publicationId="35c0-4280-5bd0-3fd1" page="120" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="9356-4db8-7727-8963" name="+2 MOV" publicationId="35c0-4280-5bd0-3fd1" page="120" hidden="false" collective="false" import="true" type="upgrade">
+              <costs>
+                <cost name=" Slots" typeId="2582-92bf-6634-1fe3" value="0.0"/>
+                <cost name="IP" typeId="5d12-d00a-b2c1-563c" value="0.0"/>
+                <cost name="XP" typeId="69b9-ef2b-2cbf-3aea" value="0.0"/>
+                <cost name=" Armor Bonus" typeId="2981-1df4-2754-80ba" value="0.0"/>
+                <cost name=" Net Worth" typeId="2130-db16-c60c-10d7" value="0.0"/>
+                <cost name="CC" typeId="7d2d-b9e4-4f97-2e68" value="0.0"/>
+              </costs>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
         <selectionEntryGroup id="5dff-fd9f-9ba2-261c" name="Tricks of the Trade" publicationId="35c0-4280-5bd0-3fd1" page="86" hidden="false" collective="false" import="true">
